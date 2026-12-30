@@ -6,6 +6,8 @@ signal processors, and these days I build web and LLM applications in finance.
 Most of my work is in private repositories. What you'll find here are side
 projects and things I wrote while learning:
 
+- [garmin-mcp-server](https://github.com/rzubala/garmin-mcp-server): lets AI assistants read my Garmin activities and health data
+- [devtools-mcp-server](https://github.com/rzubala/devtools-mcp-server): gives AI assistants read-only access to PostgreSQL and Jira
 - [gift-draw](https://github.com/rzubala/gift-draw): draws names for a gift exchange ([try it](https://rafal.zubala.com/gift-draw/))
 - [radio-pi](https://github.com/rzubala/radio-pi): a phone app that controls my Raspberry Pi radio
 - [milk](https://github.com/rzubala/milk): tracks a baby's feeding
